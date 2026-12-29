@@ -7,7 +7,9 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
-## [Unreleased]
+## [Unreleased] - 2026/12/29
+
+- Update moPepGen from 1.5.0 to 1.5.1 and switch the default image to `ghcr.io/zhuchcn/mopepgen`.
 
 ## 1.1.0-rc2 - 2025/07/21
 
